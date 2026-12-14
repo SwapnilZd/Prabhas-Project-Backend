@@ -1,6 +1,8 @@
 .env
-ownenv/
-__pycache__/
+**/.env
+venv/
+.venv/
+**/__pycache__/
 *.pyc
-.pytest_cache/
-.idea/
+node_modules/
+check_db.py

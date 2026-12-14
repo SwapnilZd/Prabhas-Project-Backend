@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    width: 380px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 22px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.register-link {
+    margin-top: 20px;
+}
+
+:root {
+  --parrot-green: #7ED957;
+  --sunrise-orange: #FFAA5C;
+  --morning-cream: #FFF4DC;
+  --strawberry-red: #E85D75;
+  --faded-aqua: #A8DADC;
+  --olive-green: #858B45;
+}
+
+.internal-dashboard {
+  background: var(--morning-cream);
+  min-height: 100vh;
+}
+
+.add-btn {
+  background: var(--sunrise-orange);
+}
+
+.delete-btn {
+  background: var(--strawberry-red);
+  color: white;
+}
+
+.info-card {
+  background: var(--faded-aqua);
+}
+
+.success-status {
+  background: var(--olive-green);
+  color: white;
+}
+
+:root {
+  --parrot-green: #7ED957;
+  --sunrise-orange: #FFAA5C;
+  --morning-cream: #FFF4DC;
+  --strawberry-red: #E85D75;
+  --faded-aqua: #A8DADC;
+  --olive-green: #858B45;
+}
+
+.internal-dashboard {
+  background: var(--morning-cream);
+  min-height: 100vh;
+}
+
+.add-btn {
+  background: var(--sunrise-orange);
+}
+
+.delete-btn {
+  background: var(--strawberry-red);
+  color: white;
+}
+
+.info-card {
+  background: var(--faded-aqua);
+}
+
+.success-status {
+  background: var(--olive-green);
+  color: white;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Prabhas Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <h1>Create Account</h1>
+            <p>Register to get started</p>
+
+            <form id="registerForm">
+                <label>Full Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label>Email</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                       placeholder="Create password" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p class="register-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Prabhas Project</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263247;
+        }
+
+        header {
+            background: #155eef;
+            color: white;
+            padding: 20px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .container {
+            padding: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        .card h3 {
+            color: #64748b;
+        }
+
+        .card p {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        button {
+            background: white;
+            color: #155eef;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        @media(max-width: 600px) {
+            .container {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Prabhas Project</h2>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+
+    <h1>Welcome to Dashboard!</h1>
+    <p>You have successfully accessed your dashboard.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Profile</h3>
+            <p>My Account</p>
+        </div>
+
+        <div class="card">
+            <h3>Account Status</h3>
+            <p>Active</p>
+        </div>
+
+        <div class="card">
+            <h3>Application</h3>
+            <p>Dashboard</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    function logout() {
+        localStorage.removeItem("access_token");
+        window.location.href = "login.html";
+    }
+</script>
+
+</body>
+</html>
