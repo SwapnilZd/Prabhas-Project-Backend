@@ -1,0 +1,11 @@
+.env
+**/.env
+ownenv/
+**/ownenv/
+venv/
+.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+Query1.sql

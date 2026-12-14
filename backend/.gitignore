@@ -1,0 +1,6 @@
+.env
+ownenv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
